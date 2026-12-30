@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated": "2026-12-29T04:36:51",
-    "count": 29,
+    "generated": "2026-12-30T04:36:47",
+    "count": 28,
     "source_note": "Open California firefighter listings pulled from the NEOGOV/GovernmentJobs RSS feed. Verify every listing against the department before relying on it; postings and dates change."
   },
   "listings": [
@@ -10,44 +10,14 @@
       "title": "Fire Fighter Paramedic - Lateral",
       "region": "Bay Area",
       "open_date": "2026-12-15",
-      "close_date": "2026-12-29",
+      "close_date": "2027-01-13",
       "source_url": "https://www.governmentjobs.com/careers/oaklandca/jobs/5525622-0",
       "source": "governmentjobs",
       "role_type": "Lateral / Full Time Civil Service",
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:30:03+00:00"
-    },
-    {
-      "department": "Tracy Fire Department",
-      "title": "Firefighter (State Firefighter 1 & EMT or Paramedic) - South San Joaquin County Fire Authority",
-      "region": "Sacramento/Central Valley",
-      "open_date": "2026-12-15",
-      "close_date": "2026-12-29",
-      "close_time_pt": "17:00",
-      "source_url": "https://www.governmentjobs.com/careers/tracyca/jobs/5579883-0",
-      "source": "governmentjobs",
-      "role_type": "Full Time",
-      "eligibility": "Eligibility: confirm in posting",
-      "eligibility_excerpt": "",
-      "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:30:39+00:00"
-    },
-    {
-      "department": "Tracy Fire Department",
-      "title": "Firefighter (Lateral & EMT or Paramedic) - South San Joaquin County Fire Authority",
-      "region": "Sacramento/Central Valley",
-      "open_date": "2026-12-15",
-      "close_date": "2026-12-29",
-      "close_time_pt": "17:00",
-      "source_url": "https://www.governmentjobs.com/careers/tracyca/jobs/5580189-0",
-      "source": "governmentjobs",
-      "role_type": "Lateral / Full Time",
-      "eligibility": "Eligibility: confirm in posting",
-      "eligibility_excerpt": "",
-      "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:30:39+00:00"
+      "observed_at": "2026-12-30T12:30:03+00:00"
     },
     {
       "department": "Los Angeles County Fire Department",
@@ -61,7 +31,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:31:08+00:00"
+      "observed_at": "2026-12-30T12:31:06+00:00"
     },
     {
       "department": "Monrovia Fire Department",
@@ -75,7 +45,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:31:34+00:00"
+      "observed_at": "2026-12-30T12:31:32+00:00"
     },
     {
       "department": "El Segundo Fire Department",
@@ -89,7 +59,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:31:55+00:00"
+      "observed_at": "2026-12-30T12:31:53+00:00"
     },
     {
       "department": "Watsonville Fire Department",
@@ -103,7 +73,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:32:06+00:00"
+      "observed_at": "2026-12-30T12:32:04+00:00"
     },
     {
       "department": "San Bernardino County Fire",
@@ -117,7 +87,7 @@
       "eligibility": "Internal/promotional recruitment only",
       "eligibility_excerpt": "",
       "source_exam_type": "Promotional",
-      "observed_at": "2026-12-29T12:32:30+00:00"
+      "observed_at": "2026-12-30T12:32:27+00:00"
     },
     {
       "department": "Rialto Fire Department",
@@ -131,7 +101,7 @@
       "eligibility": "Internal/promotional recruitment only",
       "eligibility_excerpt": "",
       "source_exam_type": "Promotional",
-      "observed_at": "2026-12-29T12:32:32+00:00"
+      "observed_at": "2026-12-30T12:32:30+00:00"
     },
     {
       "department": "Rialto Fire Department",
@@ -145,7 +115,7 @@
       "eligibility": "Internal/promotional recruitment only",
       "eligibility_excerpt": "",
       "source_exam_type": "Promotional",
-      "observed_at": "2026-12-29T12:32:32+00:00"
+      "observed_at": "2026-12-30T12:32:30+00:00"
     },
     {
       "department": "Vacaville Fire Department",
@@ -159,7 +129,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:33:44+00:00"
+      "observed_at": "2026-12-30T12:33:45+00:00"
     },
     {
       "department": "Five Cities Fire Authority",
@@ -174,7 +144,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:33:46+00:00"
+      "observed_at": "2026-12-30T12:33:48+00:00"
     },
     {
       "department": "Lompoc Fire Department",
@@ -188,7 +158,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open & Promotional",
-      "observed_at": "2026-12-29T12:33:51+00:00"
+      "observed_at": "2026-12-30T12:34:00+00:00"
     },
     {
       "department": "Santa Cruz Fire Department",
@@ -203,7 +173,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:34:18+00:00"
+      "observed_at": "2026-12-30T12:34:19+00:00"
     },
     {
       "department": "Apple Valley Fire Protection District",
@@ -218,7 +188,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:34:20+00:00"
+      "observed_at": "2026-12-30T12:34:21+00:00"
     },
     {
       "department": "Barstow Fire Protection District",
@@ -232,7 +202,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:34:25+00:00"
+      "observed_at": "2026-12-30T12:34:25+00:00"
     },
     {
       "department": "Cathedral City Fire Department",
@@ -246,7 +216,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:34:28+00:00"
+      "observed_at": "2026-12-30T12:34:27+00:00"
     },
     {
       "department": "Corona Fire Department",
@@ -260,7 +230,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:34:34+00:00"
+      "observed_at": "2026-12-30T12:34:34+00:00"
     },
     {
       "department": "Montclair Fire Department",
@@ -274,7 +244,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:34:42+00:00"
+      "observed_at": "2026-12-30T12:34:41+00:00"
     },
     {
       "department": "Montclair Fire Department",
@@ -288,7 +258,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:34:42+00:00"
+      "observed_at": "2026-12-30T12:34:41+00:00"
     },
     {
       "department": "Montclair Fire Department",
@@ -302,7 +272,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:34:42+00:00"
+      "observed_at": "2026-12-30T12:34:41+00:00"
     },
     {
       "department": "Alhambra Fire Department",
@@ -316,7 +286,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:34:53+00:00"
+      "observed_at": "2026-12-30T12:34:51+00:00"
     },
     {
       "department": "Orange County Fire Authority",
@@ -330,7 +300,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open & Promotional",
-      "observed_at": "2026-12-29T12:35:16+00:00"
+      "observed_at": "2026-12-30T12:35:13+00:00"
     },
     {
       "department": "Santa Fe Springs Fire Department",
@@ -345,7 +315,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:35:25+00:00"
+      "observed_at": "2026-12-30T12:35:22+00:00"
     },
     {
       "department": "Coalinga Fire Department",
@@ -359,7 +329,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:35:48+00:00"
+      "observed_at": "2026-12-30T12:35:45+00:00"
     },
     {
       "department": "Lindsay Fire Department",
@@ -373,7 +343,21 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:35:59+00:00"
+      "observed_at": "2026-12-30T12:35:56+00:00"
+    },
+    {
+      "department": "Reedley Fire Department",
+      "title": "Volunteer Paid-Call Firefighter",
+      "region": "Sacramento/Central Valley",
+      "open_date": "2026-10-27",
+      "close_date": null,
+      "source_url": "https://www.governmentjobs.com/careers/reedley/jobs/5530393-0",
+      "source": "governmentjobs",
+      "role_type": "Volunteer / Volunteer Firefighter",
+      "eligibility": "Eligibility: confirm in posting",
+      "eligibility_excerpt": "",
+      "source_exam_type": "Open",
+      "observed_at": "2026-12-30T12:36:05+00:00"
     },
     {
       "department": "Rocklin Fire Department",
@@ -387,7 +371,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:36:10+00:00"
+      "observed_at": "2026-12-30T12:36:07+00:00"
     },
     {
       "department": "Rocklin Fire Department",
@@ -401,7 +385,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:36:10+00:00"
+      "observed_at": "2026-12-30T12:36:07+00:00"
     },
     {
       "department": "Imperial County Fire Department",
@@ -415,7 +399,7 @@
       "eligibility": "Eligibility: confirm in posting",
       "eligibility_excerpt": "",
       "source_exam_type": "Open",
-      "observed_at": "2026-12-29T12:36:44+00:00"
+      "observed_at": "2026-12-30T12:36:41+00:00"
     }
   ]
 }
